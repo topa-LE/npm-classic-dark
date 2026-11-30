@@ -1,4 +1,4 @@
-# NPM Classic Dark
+# 🎨 NPM Classic Dark
 
 ![Version](https://img.shields.io/badge/version-1.0.0-356a9a)
 ![NPM](https://img.shields.io/badge/NPM-2.17.1-356a9a)
@@ -14,7 +14,7 @@ dark themes, a dedicated theme switcher and a font switcher.
 Designed for users who prefer a clean, consistent and
 comfortable dark interface.
 
-## Features
+## ✨ Features
 
 - Three carefully designed dark themes.
 - Original NPM appearance available at any time.
@@ -29,31 +29,51 @@ comfortable dark interface.
 - Installation, update and uninstall scripts.
 - Automatic rollback for detected installation and update errors.
 
-## Available themes
+## 🎨 Available Themes
 
-| Theme | Background | Surface | Accent |
-| --- | --- | --- | --- |
-| Classic Blue Dark | `#111827` | `#1F2937` | `#356A9A` |
-| Anthracite Dark | `#151B23` | `#22272E` | `#356A9A` |
-| Petrol Gray Dark | `#121A1D` | `#202A2E` | `#356A9A` |
-| NPM Original | Native | Native | Native |
+<table width="837">
+  <thead>
+    <tr>
+      <th width="261" align="left">Theme</th>
+      <th width="576" align="left">Color Palette</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="261" align="left"><strong>Classic Blue Dark</strong></td>
+      <td width="576" align="left">Background: <code>#111827</code> · Surface: <code>#1F2937</code> · Accent: <code>#356A9A</code></td>
+    </tr>
+    <tr>
+      <td width="261" align="left"><strong>Anthracite Dark</strong></td>
+      <td width="576" align="left">Background: <code>#151B23</code> · Surface: <code>#22272E</code> · Accent: <code>#356A9A</code></td>
+    </tr>
+    <tr>
+      <td width="261" align="left"><strong>Petrol Gray Dark</strong></td>
+      <td width="576" align="left">Background: <code>#121A1D</code> · Surface: <code>#202A2E</code> · Accent: <code>#356A9A</code></td>
+    </tr>
+    <tr>
+      <td width="261" align="left"><strong>NPM Original</strong></td>
+      <td width="576" align="left">Native Nginx Proxy Manager appearance</td>
+    </tr>
+  </tbody>
+</table>
 
-### Classic Blue Dark
+### 🔵 Classic Blue Dark
 
 Inspired by the familiar blue-gray dark interface of
 Nginx Proxy Manager 2.16.0.
 
-### Anthracite Dark
+### ⚫ Anthracite Dark
 
 A modern charcoal-gray interface with subtle cool tones
 and a consistent steel-blue accent.
 
-### Petrol Gray Dark
+### 🟢 Petrol Gray Dark
 
 A refined dark petrol-gray interface with muted surfaces
 and carefully balanced contrast.
 
-## Font switcher
+## 🔤 Font Switcher
 
 Choose between the original NPM font and ten additional
 font families directly from the administration interface.
@@ -73,18 +93,35 @@ font families directly from the administration interface.
 All additional fonts are served locally.
 No external font service is required.
 
-## Compatibility
+## 🔗 Compatibility
 
-| Nginx Proxy Manager | Support |
-| --- | --- |
-| 2.17.1 | Tested and supported |
-| 2.16.0 | Original design reference |
-| Other versions | Not currently supported |
+<table width="837">
+  <thead>
+    <tr>
+      <th width="261" align="left">Nginx Proxy Manager</th>
+      <th width="576" align="left">Support</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="261" align="left"><strong>2.17.1</strong></td>
+      <td width="576" align="left">Tested and supported</td>
+    </tr>
+    <tr>
+      <td width="261" align="left">2.16.0</td>
+      <td width="576" align="left">Original design reference</td>
+    </tr>
+    <tr>
+      <td width="261" align="left">Other versions</td>
+      <td width="576" align="left">Not currently supported</td>
+    </tr>
+  </tbody>
+</table>
 
 The installer checks the actual NPM version before
 making changes to the frontend.
 
-## Requirements
+## 📋 Requirements
 
 - Linux host with Bash.
 - Docker and access to the Docker daemon.
@@ -96,7 +133,7 @@ making changes to the frontend.
 Run the scripts on the Docker host, not inside
 the Nginx Proxy Manager container.
 
-## Installation
+## 🚀 Installation
 
 Clone the stable release:
 
@@ -130,7 +167,7 @@ Refresh your browser using `Ctrl+F5`.
 The theme and font switchers are available in the
 administration interface header.
 
-## Updating
+## 🔄 Updating
 
 Download and install the latest stable GitHub release:
 
@@ -150,7 +187,7 @@ a temporary backup of the existing theme installation.
 If a detected installation error occurs, the updater
 attempts to restore the previous working installation.
 
-## After an NPM container update
+## 📦 After an NPM Container Update
 
 NPM Classic Dark is installed into the writable
 frontend layer of the existing official container.
@@ -173,7 +210,7 @@ they can be supported.
 Automatic reinstallation in the background is not
 currently provided.
 
-## Uninstallation
+## 🗑️ Uninstallation
 
 Restore the original NPM interface:
 
@@ -195,7 +232,7 @@ Refresh your browser using `Ctrl+F5`.
 Browser theme and font preferences may remain in local
 storage for future installations.
 
-## Architecture and safety
+## 🛡️ Architecture and Safety
 
 NPM Classic Dark is a frontend extension for the
 official Nginx Proxy Manager Docker image.
@@ -230,7 +267,7 @@ Automatic rollback has been tested with a controlled
 installation failure. Recovery from power loss, forced
 termination or Docker daemon failure is not guaranteed.
 
-## Project structure
+## 📁 Project Structure
 
 ```text
 npm-classic-dark/
@@ -257,7 +294,7 @@ npm-classic-dark/
 └── LICENSE
 ```
 
-## License
+## 📜 License
 
 The original project code is released under the MIT License.
 
@@ -267,7 +304,7 @@ See [LICENSE](LICENSE) and
 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
 for additional information.
 
-## Credits
+## 🤝 Credits
 
 This project is inspired by the original dark interface
 of Nginx Proxy Manager.
@@ -279,12 +316,12 @@ NPM Classic Dark is an independent community project.
 It is not an official Nginx Proxy Manager extension
 and is not affiliated with its maintainers.
 
-## Author
+## 👤 Author
 
 Developed and maintained by
 [topa-LE](https://github.com/topa-LE).
 
-## Feedback and support
+## 💬 Feedback and Support
 
 Bug reports, suggestions and compatibility feedback
 are welcome through
