@@ -1,0 +1,190 @@
+/*
+ * NPM Classic Blue Dark
+ * TP7 Font Library
+ * Version: 0.1.0
+ * Local fonts - no external requests
+ */
+
+@font-face {
+    font-family: "TP7 Clear Sans";
+    src: url("/fonts/tp7-library/clear-sans/clear-sans.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Clear Sans";
+    src: url("/fonts/tp7-library/clear-sans/clear-sans-bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Cuprum";
+    src: url("/fonts/tp7-library/cuprum/Cuprum-Variable.woff2") format("woff2");
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Dosis";
+    src: url("/fonts/tp7-library/dosis/Dosis-Variable.woff2") format("woff2");
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Inter";
+    src: url("/fonts/tp7-library/inter/InterVariable.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Maven Pro";
+    src: url("/fonts/tp7-library/maven-pro/MavenPro.woff2") format("woff2");
+    font-weight: 400 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Play";
+    src: url("/fonts/tp7-library/play/Play-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Play";
+    src: url("/fonts/tp7-library/play/Play-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Roboto Condensed";
+    src: url("/fonts/tp7-library/roboto-condensed/RobotoCondensed-Variable.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Ubuntu Condensed";
+    src: url("/fonts/tp7-library/ubuntu-condensed/UbuntuCondensed-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Saira Condensed";
+    src: url("/fonts/tp7-library/saira-condensed/SairaCondensed-Thin.woff2") format("woff2");
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Saira Condensed";
+    src: url("/fonts/tp7-library/saira-condensed/SairaCondensed-ExtraLight.woff2") format("woff2");
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Saira Condensed";
+    src: url("/fonts/tp7-library/saira-condensed/SairaCondensed-Light.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Saira Condensed";
+    src: url("/fonts/tp7-library/saira-condensed/SairaCondensed-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Saira Condensed";
+    src: url("/fonts/tp7-library/saira-condensed/SairaCondensed-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Saira Condensed";
+    src: url("/fonts/tp7-library/saira-condensed/SairaCondensed-SemiBold.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Saira Condensed";
+    src: url("/fonts/tp7-library/saira-condensed/SairaCondensed-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Saira Condensed";
+    src: url("/fonts/tp7-library/saira-condensed/SairaCondensed-ExtraBold.woff2") format("woff2");
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Saira Condensed";
+    src: url("/fonts/tp7-library/saira-condensed/SairaCondensed-Black.woff2") format("woff2");
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Titillium Web";
+    src: url("/fonts/tp7-library/titillium-web/TitilliumWeb-Light.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Titillium Web";
+    src: url("/fonts/tp7-library/titillium-web/TitilliumWeb-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Titillium Web";
+    src: url("/fonts/tp7-library/titillium-web/TitilliumWeb-SemiBold.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TP7 Titillium Web";
+    src: url("/fonts/tp7-library/titillium-web/TitilliumWeb-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}

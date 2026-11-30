@@ -1,0 +1,29 @@
+# Changelog
+
+All notable changes to NPM Classic Dark will be documented in this file.
+
+## [1.0.0] - Unreleased
+
+### Added
+
+- Classic Blue Dark theme inspired by Nginx Proxy Manager 2.16.0.
+- Anthracite Dark theme.
+- Petrol Gray Dark theme.
+- Deep Steel Blue accent color.
+- Modular CSS theme architecture.
+- Integrated theme switcher with color previews.
+- Integrated font switcher with ten optional font families.
+- Original NPM theme and font options.
+- Persistent theme and font preferences using local storage.
+- Compatibility with the native NPM light and dark mode switch.
+- Theme-specific dropdown styling.
+- Locally hosted fonts without external font requests.
+- Third-party font license notices.
+
+### Compatibility
+
+- Developed and visually tested with Nginx Proxy Manager 2.17.1.
+- Nginx Proxy Manager 2.16.0 used as the classic design reference.
+- Native functional status colors preserved.
+- No application database modifications required by the theme.
+

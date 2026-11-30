@@ -1,0 +1,61 @@
+/*
+ * NPM Classic Dark
+ * Theme: Anthracite Dark
+ * Theme ID: anthracite-dark
+ * Palette version: 0.1.1
+ * Refined dark anthracite palette
+ */
+
+html[data-npm-theme="anthracite-dark"] {
+    --npm-gray-50: #f9fafb;
+    --npm-gray-100: #f3f4f6;
+    --npm-gray-200: #e5e7eb;
+    --npm-gray-300: #d1d5db;
+    --npm-gray-400: #9ca3af;
+    --npm-gray-500: #6b7280;
+    --npm-gray-600: #464e58;
+    --npm-gray-700: #363e48;
+    --npm-gray-800: #22272e;
+    --npm-gray-900: #151b23;
+    --npm-gray-950: #0c1015;
+    --npm-accent: #356a9a;
+    --npm-accent-rgb: 53,106,154;
+    --npm-accent-rgb-space: 53 106 154;
+    --npm-accent-light-rgb: 235,240,245;
+    --npm-body-bg-rgb: 21,27,35;
+    --npm-surface-rgb: 34,39,46;
+    --npm-surface-light-rgb: 232.9,233.4,234.1;
+    --npm-tertiary-bg: #1c2229;
+    --npm-tertiary-bg-rgb: 28,34,41;
+    --npm-active-bg: #292f37;
+    --npm-subtle-bg: #10151b;
+    --npm-border: #363e48;
+    --npm-border-dark: #2c343e;
+    --npm-border-active: #454f5b;
+    --npm-border-translucent: #78859433;
+    --npm-text-rgb: 229,231,235;
+    --npm-text-rgb-space: 229 231 235;
+    --npm-text-secondary: #e5e7ebbf;
+    --npm-text-tertiary: #e5e7eb80;
+    --npm-muted-rgb: 107,114,128;
+    --npm-muted-light-rgb: 240.2,240.9,242.3;
+    --npm-light-rgb: 249,250,251;
+    --npm-light-tint-rgb: 254.4,254.5,254.6;
+    --npm-white: #ffffff;
+    --npm-white-rgb: 255,255,255;
+    --npm-white-hover: #ffffff26;
+    --npm-link: #6aa9e3;
+    --npm-link-rgb: 105.6,168.6,227.4;
+    --npm-link-hover: #87bae9;
+    --npm-link-hover-rgb: 135.48,185.88,232.92;
+    --npm-save-green: #74b816;
+    --npm-save-green-rgb: 116,184,22;
+    --npm-shadow-color: rgb(0 0 0 / 12.5%);
+    --npm-switch-knob: rgba(255, 255, 255, 0.25);
+
+    /* Theme-specific interaction colors */
+    --npm-selection-normal: #242a31;
+    --npm-selection-hover: #303842;
+    --npm-selection-active: #414b57;
+    --npm-selection-border: #657383;
+}
