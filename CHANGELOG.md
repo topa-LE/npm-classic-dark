@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.0.1] - 2026-11-30
+
+### Added
+
+- Bootstrap installer for simplified installation.
+- Optional Git installation with explicit user confirmation.
+- Automatic discovery and download of the latest stable release.
+- Temporary download staging and cleanup.
+
+### Changed
+
+- Updated installation instructions and project version.
+
+### Compatibility
+
+- Nginx Proxy Manager 2.17.1.
+- All existing themes and font switcher assets remain unchanged.
+
 All notable changes to NPM Classic Dark will be documented in this file.
 
 ## [1.0.0] - Unreleased

@@ -133,3 +133,6 @@ __pycache__/
 !/update.sh
 !/uninstall.sh
 !/scripts/common.sh
+
+# Bootstrap installer
+!/bootstrap.sh

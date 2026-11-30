@@ -1,6 +1,6 @@
 # 🎨 NPM Classic Dark
 
-![Version](https://img.shields.io/badge/version-1.0.0-356a9a)
+![Version](https://img.shields.io/badge/version-1.0.1-356a9a)
 ![NPM](https://img.shields.io/badge/NPM-2.17.1-356a9a)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Docker](https://img.shields.io/badge/Docker-official_image-2496ED)
@@ -27,6 +27,7 @@ comfortable dark interface.
 - No changes to your Docker Compose configuration.
 - No container restart required for theme installation.
 - Installation, update and uninstall scripts.
+- Bootstrap installer with optional automatic Git installation.
 - Automatic rollback for detected installation and update errors.
 
 ## 🎨 Available Themes
@@ -126,8 +127,9 @@ making changes to the frontend.
 - Linux host with Bash.
 - Docker and access to the Docker daemon.
 - Running official `jc21/nginx-proxy-manager` container.
-- Git.
-- curl for downloading release information.
+- Git (the bootstrap installer offers to install it if missing).
+- curl for downloading release information and the bootstrap installer.
+- Root privileges or appropriate sudo access for system package installation.
 - Standard Linux command-line utilities.
 
 Run the scripts on the Docker host, not inside
@@ -135,10 +137,42 @@ the Nginx Proxy Manager container.
 
 ## 🚀 Installation
 
-Clone the stable release:
+### Quick Installation (Recommended)
+
+Run the following command on your Docker host as root:
 
 ```sh
-git clone --branch v1.0.0 --depth 1 https://github.com/topa-LE/npm-classic-dark.git
+(
+    set -e
+    installer=$(mktemp)
+    trap 'rm -f "$installer"' EXIT
+    curl -fsSL https://raw.githubusercontent.com/topa-LE/npm-classic-dark/v1.0.1/bootstrap.sh -o "$installer"
+    bash "$installer"
+)
+```
+
+The bootstrap installer:
+
+- Checks the required system tools.
+- Offers to install Git if it is missing.
+- Downloads the latest stable GitHub release.
+- Installs NPM Classic Dark into the existing official NPM container.
+- Stores the installation scripts in `/opt/npm-classic-dark`.
+
+Git installation requires explicit user confirmation.
+Automatic package installation is available for supported
+Linux package managers.
+
+Existing installation directories are not overwritten.
+Use the update script for an existing installation.
+
+### Manual Installation
+
+If Git is already installed, you can also clone
+the stable release manually:
+
+```sh
+git clone --branch v1.0.1 --depth 1 https://github.com/topa-LE/npm-classic-dark.git
 cd npm-classic-dark
 ```
 
@@ -168,6 +202,9 @@ The theme and font switchers are available in the
 administration interface header.
 
 ## 🔄 Updating
+
+Run the following commands from your installation directory
+(`/opt/npm-classic-dark` when using the bootstrap installer).
 
 Download and install the latest stable GitHub release:
 
@@ -211,6 +248,8 @@ Automatic reinstallation in the background is not
 currently provided.
 
 ## 🗑️ Uninstallation
+
+Run the uninstaller from your installation directory.
 
 Restore the original NPM interface:
 
@@ -271,6 +310,7 @@ termination or Docker daemon failure is not guaranteed.
 
 ```text
 npm-classic-dark/
+├── bootstrap.sh
 ├── install.sh
 ├── update.sh
 ├── uninstall.sh
