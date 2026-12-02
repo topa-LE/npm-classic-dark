@@ -1,7 +1,7 @@
 /*
  * NPM Classic Blue Dark
  * Shared Switcher Core
- * Version: 0.1.0
+ * Version: 0.1.1
  */
 (() => {
     'use strict';
@@ -103,6 +103,39 @@
         }
     }
 
+    function mountFooter() {
+        const footer = document.querySelector('footer.footer');
+
+        if (!footer) return;
+
+        if (footer.querySelector('#npm-classic-footer-link')) {
+            return;
+        }
+
+        const original = [...footer.querySelectorAll('a[href]')]
+            .find(link => /^fork me on github$/i.test(
+                link.textContent.trim()
+            ));
+
+        if (!original || !original.parentElement) return;
+
+        const group = document.createElement('span');
+        group.id = 'npm-classic-footer-link';
+
+        const link = document.createElement('a');
+
+        link.className = original.className;
+        link.href = 'https://github.com/topa-LE/npm-classic-dark';
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = 'My Dark NPM Themes';
+
+        group.appendChild(link);
+        group.appendChild(document.createTextNode(' · '));
+
+        original.before(group);
+    }
+
     function schedule() {
         if (scheduled) return;
 
@@ -110,6 +143,7 @@
 
         requestAnimationFrame(() => {
             scheduled = false;
+            mountFooter();
             mount();
         });
     }

@@ -3,7 +3,7 @@
 set -euo pipefail
 
 PROJECT_NAME="NPM Classic Dark"
-PROJECT_VERSION="1.0.1"
+PROJECT_VERSION="1.0.2"
 SUPPORTED_NPM_VERSION="2.17.1"
 FRONTEND_DIR="/app/frontend"
 GITHUB_REPOSITORY="topa-LE/npm-classic-dark"

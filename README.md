@@ -1,6 +1,6 @@
 # 🎨 NPM Classic Dark
 
-![Version](https://img.shields.io/badge/version-1.0.1-356a9a)
+![Version](https://img.shields.io/badge/version-1.0.2-356a9a)
 ![NPM](https://img.shields.io/badge/NPM-2.17.1-356a9a)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Docker](https://img.shields.io/badge/Docker-official_image-2496ED)
@@ -146,7 +146,7 @@ Run the following command on your Docker host as root:
     set -e
     installer=$(mktemp)
     trap 'rm -f "$installer"' EXIT
-    curl -fsSL https://raw.githubusercontent.com/topa-LE/npm-classic-dark/v1.0.1/bootstrap.sh -o "$installer"
+    curl -fsSL https://raw.githubusercontent.com/topa-LE/npm-classic-dark/v1.0.2/bootstrap.sh -o "$installer"
     bash "$installer"
 )
 ```
@@ -172,7 +172,7 @@ If Git is already installed, you can also clone
 the stable release manually:
 
 ```sh
-git clone --branch v1.0.1 --depth 1 https://github.com/topa-LE/npm-classic-dark.git
+git clone --branch v1.0.2 --depth 1 https://github.com/topa-LE/npm-classic-dark.git
 cd npm-classic-dark
 ```
 

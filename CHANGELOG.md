@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.0.2] - 2026-12-02
+
+### Added
+
+- My Dark NPM Themes repository link in the NPM footer.
+- Automatic footer link restoration after frontend rendering.
+
+### Changed
+
+- Shared switcher core updated to version 0.1.1.
+- Original NPM footer links and copyright remain unchanged.
+
 ## [1.0.1] - 2026-11-30
 
 ### Added
