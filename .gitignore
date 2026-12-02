@@ -136,3 +136,8 @@ __pycache__/
 
 # Bootstrap installer
 !/bootstrap.sh
+
+# Documentation images
+!/docs/
+!/docs/images/
+!/docs/images/npm-dark-themes-anthracite.webp

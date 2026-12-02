@@ -11,6 +11,8 @@ NPM Classic Dark brings back the familiar blue-gray appearance
 of Nginx Proxy Manager 2.16.0 and introduces two additional
 dark themes, a dedicated theme switcher and a font switcher.
 
+![NPM Classic Dark - AI-generated dashboard illustration](docs/images/npm-dark-themes-anthracite.webp)
+
 Designed for users who prefer a clean, consistent and
 comfortable dark interface.
 
