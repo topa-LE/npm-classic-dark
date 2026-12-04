@@ -1,9 +1,13 @@
-# 🎨 NPM Classic Dark
+# 🎨 NPM Classic Dark Themes
 
 ![Version](https://img.shields.io/badge/version-1.0.2-356a9a)
 ![NPM](https://img.shields.io/badge/NPM-2.17.1-356a9a)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Docker](https://img.shields.io/badge/Docker-official_image-2496ED)
+![Themes](https://img.shields.io/badge/Themes-3_Dark-526b80)
+![Fonts](https://img.shields.io/badge/Fonts-10_Families-7966a0)
+![Switcher](https://img.shields.io/badge/Switcher-Theme_%26_Font-368b85)
+![Updates](https://img.shields.io/badge/Updates-Rollback-49845d)
 
 Custom dark themes and a font switcher for Nginx Proxy Manager.
 
